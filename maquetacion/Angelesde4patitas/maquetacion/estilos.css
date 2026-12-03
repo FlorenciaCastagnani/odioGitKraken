@@ -70,6 +70,7 @@ h1{
     font-style: normal;
     font-size: var(--fs-h1);
     font-weight: 700;
+    color: var(--clr-detalles);
 }
 
 h2{
@@ -78,6 +79,7 @@ h2{
     font-style: normal;
     font-size: var(--fs-h2);
     font-weight: 700;
+    color: var(--clr-detalles);
 }
 
 h3{
@@ -94,6 +96,15 @@ h4{
     font-style: normal;
     font-size: var(--fs-h4);
     font-weight: 400;
+}
+
+h6{
+    font-family: "DynaPuff", system-ui;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--clr-trc);
 }
 
 p, ul, li, a{
@@ -143,6 +154,20 @@ p, ul, li, a{
     color: var(--clr-detalles);
 }
 
+.resaltado8{
+    font-family: "DynaPuff", system-ui;
+    color: var(--clr-trc);
+}
+
+.resaltado9{
+    font-family: "Solway", serif;
+    font-size: 30px;
+    color: var(--clr-primario);
+    background-color: var(--clr-resaltado);
+    border-radius: 15px;
+    padding: 10px;
+    text-align: center;
+}
 
 /*
 =====================================
@@ -993,13 +1018,124 @@ footer{
 }
 
 
+
+
+
+/*
+==========================================
+            DOCUMENTACION
+==========================================
+*/
+
+.portadaAnalisis{
+    background-image: url(./img/fondoPortada.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    
+
+    display: flex;
+    justify-content: center;
+}
+
+.seccion1Analisis{
+    max-width: 1150px;
+    margin: var(--mrg-top) auto;
+}
+
+.seccion2Analisis{
+    max-width: 1150px;
+    margin: var(--mrg-top) auto;
+}
+
+.seccion3Analisis{
+    max-width: 1150px;
+    margin: var(--mrg-top) auto;
+}
+
+.seccion10Analisis{
+    max-width: 1150px;
+    margin: var(--mrg-top) auto;
+}
+
+.InfoAnalisis{
+
+    max-width: 600px;
+
+}
+
+.imgAnalisis{
+    border-radius: 330px;
+    border: 4px solid var(--clr-detalles);
+    max-width: 75%;
+}
+
+.seccion2Analisis .imgAnalisis{
+    
+    max-width: 100%;
+}
+
+.Mockup{
+    max-width: 1150px;
+    margin: var(--mrg-top) auto;
+    text-align: center;
+}
+
+.VariablesdeDiseño{
+    text-align: center;
+}
+
+.VariablesTipograficas{
+    text-align: center;
+}
+
+.Atomos{
+    max-width: 1150px;
+    margin: var(--mrg-top) auto;
+    text-align: center;
+}
+
+.Moleculas{
+    max-width: 1150px;
+    margin: var(--mrg-top) auto;
+    text-align: center;
+}
+
+.Organismos{
+    max-width: 1150px;
+    margin: var(--mrg-top) auto;
+    text-align: center;
+}
+
+.Layout{
+    max-width: 1150px;
+    margin: var(--mrg-top) auto;
+    text-align: center;
+}
+
+.InfoAnalisis9{
+    max-width: 300px;
+    text-align: left;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /*
 =======================================
                 DECORACIONES
 =======================================
 */
-
-/* SECCION SOBRE NOSOTROS */
 
 .deco{
     position: absolute;
